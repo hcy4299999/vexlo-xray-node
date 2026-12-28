@@ -10,3 +10,4 @@ RUN chmod +x /entrypoint.sh
 ENV PORT=8080 WS_PATH=/ws
 EXPOSE 8080
 CMD ["/entrypoint.sh"]
+USER 1000
